@@ -49,7 +49,7 @@ git push -u origin main
 - [ ] All four chapters open on your phone, and **Next** works.
 - [ ] The candle blows out in chapter two.
 - [ ] All five lines can be found in chapter three, with sound.
-- [ ] **Plant it** and **Save my flower** work in chapter four.
+- [ ] **Plant it** and **Save your flower** work in chapter four.
 
 ## If something goes wrong
 
