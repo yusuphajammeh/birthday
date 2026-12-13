@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Where is my birthday? · Yusupha Jammeh</title>
+<meta name="claude:search" content="An animated birthday page by Yusupha Jammeh. Run a short Python script and watch it search 365 dots for one day, then celebrate.">
+<meta property="og:title" content="Where is my birthday?">
+<meta property="og:description" content="Run the code to find out.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#12141A;--card:#1E212B;--paper:#F5F1E8;--amber:#FFB000;--fog:#A5A9B6;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink) url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20160%20160%22%20width%3D%22160%22%20height%3D%22160%22%20role%3D%22img%22%20aria-labelledby%3D%22t%22%3E%3Ctitle%20id%3D%22t%22%3EYusupha%20Jammeh%20pattern%20tile%2C%20dark%3C/title%3E%3Ccircle%20cx%3D%2240%22%20cy%3D%2214%22%20r%3D%223.6%22%20fill%3D%22%23FFB000%22%20fill-opacity%3D%220.7%22/%3E%3Ccircle%20cx%3D%2254.06%22%20cy%3D%2218.13%22%20r%3D%222.4%22%20fill%3D%22%23F5F1E8%22%20fill-opacity%3D%220.15%22/%3E%3Ccircle%20cx%3D%2263.65%22%20cy%3D%2229.2%22%20r%3D%222.4%22%20fill%3D%22%23F5F1E8%22%20fill-opacity%3D%220.15%22/%3E%3Ccircle%20cx%3D%2265.74%22%20cy%3D%2243.7%22%20r%3D%222.4%22%20fill%3D%22%23F5F1E8%22%20fill-opacity%3D%220.15%22/%3E%3Ccircle%20cx%3D%2259.65%22%20cy%3D%2257.03%22%20r%3D%222.4%22%20fill%3D%22%23F5F1E8%22%20fill-opacity%3D%220.15%22/%3E%3Ccircle%20cx%3D%2247.33%22%20cy%3D%2264.95%22%20r%3D%222.4%22%20fill%3D%22%23F5F1E8%22%20fill-opacity%3D%220.15%22/%3E%3Ccircle%20cx%3D%2232.67%22%20cy%3D%2264.95%22%20r%3D%222.4%22%20fill%3D%22%23F5F1E8%22%20fill-opacity%3D%220.15%22/%3E%3Ccircle%20cx%3D%2220.35%22%20cy%3D%2257.03%22%20r%3D%222.4%22%20fill%3D%22%23F5F1E8%22%20fill-opacity%3D%220.15%22/%3E%3Ccircle%20cx%3D%2214.26%22%20cy%3D%2243.7%22%20r%3D%222.4%22%20fill%3D%22%23F5F1E8%22%20fill-opacity%3D%220.15%22/%3E%3Ccircle%20cx%3D%2216.35%22%20cy%3D%2229.2%22%20r%3D%222.4%22%20fill%3D%22%23F5F1E8%22%20fill-opacity%3D%220.15%22/%3E%3Ccircle%20cx%3D%2225.94%22%20cy%3D%2218.13%22%20r%3D%222.4%22%20fill%3D%22%23F5F1E8%22%20fill-opacity%3D%220.15%22/%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%2294%22%20r%3D%223.6%22%20fill%3D%22%23FFB000%22%20fill-opacity%3D%220.7%22/%3E%3Ccircle%20cx%3D%22134.06%22%20cy%3D%2298.13%22%20r%3D%222.4%22%20fill%3D%22%23F5F1E8%22%20fill-opacity%3D%220.15%22/%3E%3Ccircle%20cx%3D%22143.65%22%20cy%3D%22109.2%22%20r%3D%222.4%22%20fill%3D%22%23F5F1E8%22%20fill-opacity%3D%220.15%22/%3E%3Ccircle%20cx%3D%22145.74%22%20cy%3D%22123.7%22%20r%3D%222.4%22%20fill%3D%22%23F5F1E8%22%20fill-opacity%3D%220.15%22/%3E%3Ccircle%20cx%3D%22139.65%22%20cy%3D%22137.03%22%20r%3D%222.4%22%20fill%3D%22%23F5F1E8%22%20fill-opacity%3D%220.15%22/%3E%3Ccircle%20cx%3D%22127.33%22%20cy%3D%22144.95%22%20r%3D%222.4%22%20fill%3D%22%23F5F1E8%22%20fill-opacity%3D%220.15%22/%3E%3Ccircle%20cx%3D%22112.67%22%20cy%3D%22144.95%22%20r%3D%222.4%22%20fill%3D%22%23F5F1E8%22%20fill-opacity%3D%220.15%22/%3E%3Ccircle%20cx%3D%22100.35%22%20cy%3D%22137.03%22%20r%3D%222.4%22%20fill%3D%22%23F5F1E8%22%20fill-opacity%3D%220.15%22/%3E%3Ccircle%20cx%3D%2294.26%22%20cy%3D%22123.7%22%20r%3D%222.4%22%20fill%3D%22%23F5F1E8%22%20fill-opacity%3D%220.15%22/%3E%3Ccircle%20cx%3D%2296.35%22%20cy%3D%22109.2%22%20r%3D%222.4%22%20fill%3D%22%23F5F1E8%22%20fill-opacity%3D%220.15%22/%3E%3Ccircle%20cx%3D%22105.94%22%20cy%3D%2298.13%22%20r%3D%222.4%22%20fill%3D%22%23F5F1E8%22%20fill-opacity%3D%220.15%22/%3E%3C/svg%3E");background-size:160px;color:var(--paper);font-family:'JetBrains Mono',monospace}
+main{max-width:600px;margin:auto;padding:calc(48px + env(safe-area-inset-top,0px)) 20px calc(48px + env(safe-area-inset-bottom,0px))}
+h1,h2{font:700 clamp(2.6rem,11vw,4.4rem)/1.05 'Space Grotesk',sans-serif;margin:0 0 24px}
+pre{background:var(--card);border-radius:16px;padding:20px;font-size:clamp(11px,3vw,15px);line-height:1.8;overflow-x:auto}
+pre span{display:block;border-radius:4px;white-space:pre}
+pre span.on{background:#FFB00026}
+b{color:var(--amber);font-weight:500}
+button{font:500 1rem 'JetBrains Mono',monospace;background:var(--amber);color:var(--ink);border:0;border-radius:99px;padding:16px 28px;cursor:pointer;transition:transform .12s}
+button:active{transform:scale(.95)}
+button:focus-visible{outline:3px solid var(--paper);outline-offset:3px}
+button:disabled{opacity:.5}
+#dots{display:grid;grid-template-columns:repeat(25,1fr);gap:clamp(4px,1.4vw,9px);margin:32px 0 16px}
+#dots i{aspect-ratio:1;border-radius:50%;background:#3a3d46;transition:background .25s,transform .45s cubic-bezier(.34,1.56,.64,1)}
+#dots i.seen{background:var(--fog)}
+#dots i.hit{background:var(--amber);transform:scale(2.6);box-shadow:0 0 16px var(--amber)}
+#day{color:var(--fog);min-height:1.5em}
+#party{text-align:center;padding-top:64px}
+#party[hidden]{display:none}
+#party svg.sym{width:min(70%,300px);height:auto}
+#party svg.word{width:200px;height:auto;display:block;margin:40px auto 0}
+.out{color:var(--amber);line-height:1.8}
+.bit{position:fixed;top:-20px;width:10px;height:10px;border-radius:50%;pointer-events:none}
+</style>
+</head>
+<body>
+<main>
+<h1>Where is my birthday?</h1>
+<pre aria-label="Python code"><span><b>from</b> datetime <b>import</b> date, timedelta</span><span> </span><span>day = date(2026, 1, 1)</span><span><b>while</b> (day.month, day.day) != (12, 13):</span><span>    day += timedelta(days=1)</span><span> </span><span>print("New version, same me.")</span></pre>
+<button id="run">▶ Run birthday.py</button>
+<div id="dots" aria-hidden="true"></div>
+<p id="day" aria-live="polite">365 days. One of them is mine.</p>
+<section id="party" hidden tabindex="-1">
+<div class="in"><svg class="sym" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" role="img" aria-label="Signature symbol"><path fill="#F5F1E8" d="M 561,140.24 C 472.34,144.52 373.9,204.72 340.59,315.01 C 310.24,466.14 430.32,489.84 489.83,456.2 C 509.78,444.92 529.14,423.75 549.17,398.14 C 548.86,422.77 549.29,455.78 543.7,471.55 C 538.12,487.32 427.45,542.58 378.56,571.92 C 323.19,605.15 284.55,652.39 277.46,725.29 C 280.93,890.47 447.45,876.67 500.58,825.86 C 553.71,775.06 574.57,754.45 610.33,620.76 C 617.11,582.79 618.53,532.96 617.31,482.57 C 652.22,458.55 750.48,364.71 714.89,234.51 C 693.01,167.43 629.96,136.92 561,140.24 L 561,140.24 M 579.9,189.41 C 604.45,190.61 627.59,200.78 644.58,225.7 C 682.06,302.26 649.87,371.87 617.59,414.56 C 613.51,420.16 610.49,420.52 609.61,416.98 C 609.51,410.22 608.42,300.15 608.42,300.15 L 533.32,299.77 C 545.46,396.56 450.29,429.17 420.25,398.24 C 386,365.21 412.14,287.84 452.13,244.94 C 471.99,223.63 521.97,191.77 569.31,189.42 C 572.86,189.24 576.39,189.23 579.9,189.41 L 579.9,189.41 M 547.36,526.37 C 538.76,676.72 479.88,741.06 456.6,757.56 C 427.43,778.54 378.72,786.04 353.87,744.49 C 328.27,701.69 375.48,650.01 389.74,634.65 C 420.01,602.05 545.32,532.69 547.36,526.37 L 547.36,526.37"/><path fill="#FFB000" d="M 332.31,642.04 C 338.63,641.92 339.12,647.56 339.05,649.71 C 338.97,651.85 336.81,656.06 332.42,655.92 C 328.03,655.78 325.18,652.03 325.08,649.38 C 324.99,646.92 325.98,642.16 332.31,642.04 M 316.31,680.47 C 320.93,680.67 322,684.82 322.03,687.24 C 322.08,691.16 319.97,695.24 314.67,695.51 C 310.58,695.72 308.05,691.06 308.37,686.87 C 308.63,683.45 311.04,680.23 316.31,680.47 M 546.57,697.04 C 549.77,696.91 553.94,699.11 554.03,704.32 C 554.11,709.54 549.85,711.97 546.72,711.85 C 543.6,711.73 540.44,709.29 540.42,704.85 C 540.4,700.41 543.36,697.17 546.57,697.04 L 546.57,697.04 M 300.82,732.13 C 300.8,727.12 304.59,724.65 309.1,724.51 C 313.61,724.36 315.95,727.93 316.04,732.31 C 316.13,736.69 314.11,740.82 309.2,740.69 C 304.29,740.57 300.83,737.15 300.82,732.13 M 523.68,734.43 C 523.68,731.12 525.95,727.13 530.25,727.04 C 534.56,726.95 536.99,729.82 537.02,734.5 C 537.05,739.17 534.72,741.91 530.56,742.12 C 526.39,742.33 523.69,737.74 523.68,734.43 M 503.95,763.4 C 508.86,763.01 511.27,767.03 511.25,770.53 C 511.24,774.05 508.84,777.87 504.64,777.92 C 500.43,777.97 497.82,775.09 497.55,771.11 C 497.28,767.12 499.05,763.79 503.95,763.4 L 503.95,763.4 M 313,774.07 C 313.08,770.07 315.49,766.43 319.93,766.33 C 324.37,766.23 326.65,770.1 326.62,774.11 C 326.58,778.12 324.4,781.1 320.05,781.25 C 315.7,781.4 312.93,777.63 313,774.07 L 313,774.07 M 478.64,799.37 C 478.72,804.51 475.66,808 471.53,807.92 C 467.4,807.85 464.43,803.57 464.44,799.6 C 464.44,795.62 468.61,792.6 471.32,792.47 C 474.02,792.35 478.55,794.24 478.64,799.37 L 478.64,799.37 M 354.13,799.35 C 357.89,801.49 358.08,805.7 356.89,809.03 C 355.7,812.36 351.75,815.18 347.38,813.11 C 343,811.04 342.48,805.8 344.41,802.47 C 346.34,799.14 350.37,797.22 354.13,799.35 L 354.13,799.35 M 433.86,810.45 C 439.43,810.17 441.28,814.28 441.23,818.49 C 441.18,822.7 438.37,826.06 433.53,826.18 C 428.69,826.31 426.25,820.95 426.21,818.27 C 426.18,815.59 428.29,810.73 433.86,810.45 L 433.86,810.45 M 392.42,813.55 C 395.89,813.51 399.86,816.57 399.77,820.8 C 399.68,825.03 396.9,828.75 392.33,828.91 C 387.75,829.08 384.39,825.85 384.62,820.69 C 384.86,815.53 388.94,813.59 392.42,813.55 L 392.42,813.55"/></svg></div>
+<h2 class="in">New version, same me.</h2>
+<p class="in">It’s 13 December. Today is my birthday.</p>
+<p class="in out">&gt;&gt;&gt; print(me)<br>Still learning out loud.</p>
+<div class="in"><svg class="word" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 433.55 152.32" width="433.55" height="152.32" role="img" aria-label="Yusupha Jammeh"><path fill="#F5F1E8" d="M21.76 65.28V43.25L0 1.28H13.44L26.97 28.71H28.62L42.15 1.28H55.59L33.83 43.25V65.28Z M91.61 66.56Q83.75 66.56 78.13 63.68Q72.5 60.8 69.53 55.45Q66.56 50.1 66.56 42.79V1.28H78.63V43.15Q78.63 49.01 81.97 52.39Q85.3 55.77 91.61 55.77Q97.92 55.77 101.26 52.39Q104.59 49.01 104.59 43.15V1.28H116.66V42.79Q116.66 50.1 113.69 55.45Q110.72 60.8 105.1 63.68Q99.47 66.56 91.61 66.56Z M155.15 66.56Q147.75 66.56 142.08 63.91Q136.41 61.26 133.21 56.32Q130.01 51.38 130.01 44.43V41.87H141.9V44.43Q141.9 50.19 145.46 53.07Q149.03 55.95 155.15 55.95Q161.37 55.95 164.43 53.49Q167.5 51.02 167.5 47.18Q167.5 44.53 165.99 42.88Q164.48 41.23 161.6 40.18Q158.72 39.13 154.61 38.22L152.5 37.76Q145.92 36.3 141.21 34.06Q136.5 31.82 133.99 28.16Q131.47 24.5 131.47 18.65Q131.47 12.8 134.26 8.64Q137.05 4.48 142.13 2.24Q147.2 0 154.06 0Q160.91 0 166.26 2.33Q171.61 4.66 174.67 9.28Q177.74 13.9 177.74 20.85V23.59H165.85V20.85Q165.85 17.19 164.43 14.95Q163.02 12.71 160.37 11.66Q157.71 10.61 154.06 10.61Q148.57 10.61 145.97 12.66Q143.36 14.72 143.36 18.29Q143.36 20.66 144.59 22.31Q145.83 23.95 148.3 25.05Q150.77 26.15 154.61 26.97L156.71 27.43Q163.57 28.89 168.64 31.18Q173.71 33.46 176.55 37.21Q179.38 40.96 179.38 46.81Q179.38 52.66 176.41 57.1Q173.44 61.53 168 64.05Q162.56 66.56 155.15 66.56Z M217.6 66.56Q209.74 66.56 204.11 63.68Q198.49 60.8 195.52 55.45Q192.55 50.1 192.55 42.79V1.28H204.62V43.15Q204.62 49.01 207.95 52.39Q211.29 55.77 217.6 55.77Q223.91 55.77 227.25 52.39Q230.58 49.01 230.58 43.15V1.28H242.65V42.79Q242.65 50.1 239.68 55.45Q236.71 60.8 231.09 63.68Q225.46 66.56 217.6 66.56Z M258.93 65.28V1.28H285.26Q291.29 1.28 295.91 3.7Q300.53 6.13 303.13 10.51Q305.74 14.9 305.74 20.94V22.22Q305.74 28.16 303.04 32.59Q300.34 37.03 295.73 39.45Q291.11 41.87 285.26 41.87H270.99V65.28ZM270.99 30.9H284.07Q288.37 30.9 291.02 28.53Q293.67 26.15 293.67 22.03V21.12Q293.67 17.01 291.02 14.63Q288.37 12.25 284.07 12.25H270.99Z M318.72 65.28V1.28H330.79V27.7H354.56V1.28H366.63V65.28H354.56V38.67H330.79V65.28Z M378.88 65.28 395.7 1.28H416.73L433.55 65.28H421.12L417.65 51.2H394.79L391.31 65.28ZM397.62 40.05H414.81L407.04 8.87H405.39Z M21.49 152.32Q11.61 152.32 5.81 146.93Q0 141.53 0 131.84V125.81H12.07V131.84Q12.07 136.14 14.45 138.56Q16.82 140.98 21.12 140.98Q25.14 140.98 27.38 138.61Q29.62 136.23 29.62 131.84V98.01H18.65V87.04H49.01V98.01H41.69V131.84Q41.69 141.81 36.3 147.06Q30.9 152.32 21.49 152.32Z M55.59 151.04 72.41 87.04H93.44L110.26 151.04H97.83L94.35 136.96H71.5L68.02 151.04ZM74.33 125.81H91.52L83.75 94.63H82.1Z M122.51 151.04V87.04H144.91L155.98 142.81H157.62L168.69 87.04H191.09V151.04H179.38V95.91H177.74L166.77 151.04H146.83L135.86 95.91H134.22V151.04Z M207.73 151.04V87.04H230.13L241.19 142.81H242.83L253.9 87.04H276.3V151.04H264.59V95.91H262.95L251.98 151.04H232.05L221.07 95.91H219.43V151.04Z M292.94 151.04V87.04H334.08V98.01H305.01V113.28H331.52V124.25H305.01V140.07H334.63V151.04Z M348.16 151.04V87.04H360.23V113.46H384V87.04H396.07V151.04H384V124.43H360.23V151.04Z"/><g fill="#FFB000"><circle cx="6.54" cy="135.67" r="2.38"/><circle cx="11.83" cy="143.59" r="2.38"/><circle cx="20.85" cy="146.65" r="2.38"/><circle cx="29.86" cy="143.59" r="2.38"/><circle cx="35.15" cy="135.67" r="2.38"/></g></svg></div>
+</section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script>
+const $ = s => document.querySelector(s);
+const dots = Array.from({length: 365}, () => $('#dots').appendChild(document.createElement('i')));
+const lines = document.querySelectorAll('pre span');
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fmt = i => new Date(Date.UTC(2026, 0, i + 1)).toLocaleDateString('en-GB', {day:'numeric', month:'long', timeZone:'UTC'});
+const light = n => lines.forEach((l, i) => l.classList.toggle('on', i === n));
+
+function finish() {
+  dots.forEach((d, i) => d.className = i === 346 ? 'hit' : i < 346 ? 'seen' : '');
+  $('#day').textContent = 'Found it: 13 December, day 347.';
+  light(6);
+  setTimeout(celebrate, still ? 0 : 900);
+}
+function celebrate() {
+  const p = $('#party');
+  p.hidden = false;
+  $('#run').disabled = false;
+  $('#run').textContent = '↻ Run it again';
+  p.focus({preventScroll: true});
+  p.scrollIntoView({behavior: still ? 'auto' : 'smooth'});
+  if (still || !window.gsap) return;
+  gsap.from('#party .in', {y: 40, opacity: 0, duration: .7, stagger: .15, ease: 'expo.out'});
+  gsap.from('#party .sym', {clipPath: 'inset(0 0 100% 0)', duration: 1.4, ease: 'power2.inOut'});
+  for (let i = 0; i < 70; i++) {
+    const c = document.body.appendChild(document.createElement('div'));
+    c.className = 'bit';
+    c.setAttribute('aria-hidden', 'true');
+    c.style.background = ['#FFB000', '#F5F1E8', '#FFC138'][i % 3];
+    c.style.left = Math.random() * 100 + 'vw';
+    gsap.to(c, {y: innerHeight + 40, x: gsap.utils.random(-80, 80), duration: gsap.utils.random(2, 4), delay: Math.random(), ease: 'power1.in', onComplete: () => c.remove()});
+  }
+}
+$('#run').onclick = () => {
+  $('#run').disabled = true;
+  $('#party').hidden = true;
+  dots.forEach(d => d.className = '');
+  if (still) return finish();
+  $('#dots').scrollIntoView({behavior: 'smooth', block: 'center'});
+  let start;
+  const step = t => {
+    start ??= t;
+    const k = Math.min((t - start) / 3200, 1);
+    const n = Math.round(346 * (1 - Math.pow(1 - k, 3)));
+    for (let i = 0; i < n; i++) dots[i].className = 'seen';
+    $('#day').textContent = 'Checking ' + fmt(n) + '…';
+    light(k < .05 ? 2 : Math.floor(t / 180) % 2 ? 4 : 3);
+    k < 1 ? requestAnimationFrame(step) : finish();
+  };
+  requestAnimationFrame(step);
+};
+</script>
+</body>
+</html>
